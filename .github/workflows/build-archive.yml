@@ -30,7 +30,7 @@ jobs:
         with:
           name: gta6-vehicle-images
           path: |
-            output/gta6-vehicle-images.zip
+            output/images/
             output/vehicles.csv
           if-no-files-found: error
           retention-days: 30
