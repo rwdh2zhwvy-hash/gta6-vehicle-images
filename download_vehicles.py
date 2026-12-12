@@ -86,8 +86,8 @@ def main():
         if not name or name.lower() in {"vehicle", "image"}:
             continue
 
-        maker = clean(cells[3].get_text(" ", strip=True)) if len(cells) > 3 else ""
-        vehicle_class = clean(cells[4].get_text(" ", strip=True)) if len(cells) > 4 else ""
+        maker = clean(cells[2].get_text(" ", strip=True)) if len(cells) > 2 else ""
+        vehicle_class = clean(cells[3].get_text(" ", strip=True)) if len(cells) > 3 else ""
 
         image_url = get_main_image(row, detail_url)
         filename = ""
